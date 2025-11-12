@@ -1,0 +1,33 @@
+mat-toolbar{
+    display: flex;
+    padding: 3dvh 5dvw;
+    box-shadow: 2px 4px 10px rgba(0,0,0,0.1);
+    #logo{
+        display: flex;
+        align-items: center;
+        img{
+            height: 8dvh;
+            width: auto;
+            margin-right: 1dvw;
+        }
+        p{
+            font-family: "Quicksand";
+            font-size: 1.4dvw;
+            color: #7b3414;
+        }
+    }
+    #links{
+        margin-left: auto;
+        a{
+            font-family: "Roboto";
+            font-size: 1.2dvw;
+            color: #364153;
+            margin-left: 3dvw;
+            text-decoration: none;
+            transition: ease-in-out 0.1s;
+            &:hover{
+                color: #7b3414;
+            }
+        }
+    }
+}
