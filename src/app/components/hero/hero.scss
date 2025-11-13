@@ -1,0 +1,13 @@
+#hero-container{
+    height: 89vh;
+    background-image: url('/images/background_hero.webp');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    img{
+        height: 12dvh;
+    }
+}

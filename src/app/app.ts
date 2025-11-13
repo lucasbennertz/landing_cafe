@@ -1,11 +1,13 @@
 import { Component, signal } from '@angular/core';
 import { Header } from './template/header/header';
+import { Hero } from "./components/hero/hero";
 
 @Component({
   selector: 'app-root',
   imports: [
-    Header
-  ],
+    Header,
+    Hero
+],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
