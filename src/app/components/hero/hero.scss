@@ -1,6 +1,6 @@
 #hero-container{
     height: 89vh;
-    background-image: url('/images/background_hero.webp');
+    background: url('/images/background_hero.webp');
     background-size: cover;
     background-position: center;
     display: flex;
@@ -9,5 +9,42 @@
     flex-direction: column;
     img{
         height: 12dvh;
+        margin-bottom: 4dvh;
+    }
+    #hero-text{
+        text-align: center;
+        color: #f6f5f4;
+        h2{
+            font-size: 4dvh;
+            margin-bottom: 3dvh;
+        }
+        p{
+            font-size: 3dvh;
+            max-width: 50dvw;
+            margin: 2dvh auto;
+        }
+        #orange-button, #white-button{
+            display: inline-block;
+            margin: 2dvh 1dvh 0 1dvh;
+            padding: 1.5dvh 3dvh;
+            font-size: 3dvh;
+            text-decoration: none;
+            border-radius: 1.5dvh;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        #orange-button{
+            background-color: #FFA500;
+            color: #fff;
+            &:hover{
+                background-color: #e59400;
+            }
+        }
+        #white-button{
+            background-color: #fff;
+            color: #333;
+            &:hover{
+                background-color: #e0e0e0;
+            }
+        }
     }
 }
